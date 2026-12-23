@@ -1,0 +1,101 @@
+{
+  "spec_hash": "080bc89b2301bf6d",
+  "period": "discovery",
+  "missing_quarters": [],
+  "source_sha256_16": {
+    "2006q1_form345.zip": "62becdadbe5eaff6",
+    "2006q2_form345.zip": "a787efec9ff37f20",
+    "2006q3_form345.zip": "ab82fad621ca5e2d",
+    "2006q4_form345.zip": "b5c82cdec683f534",
+    "2007q1_form345.zip": "de4b7259247e3b99",
+    "2007q2_form345.zip": "cf8c84c69ae31532",
+    "2007q3_form345.zip": "7d635af4f1dd591e",
+    "2007q4_form345.zip": "1d3040fe4d601f3f",
+    "2008q1_form345.zip": "872feae22ded06ed",
+    "2008q2_form345.zip": "3716ca2bd8be9f4d",
+    "2008q3_form345.zip": "4efecc7ec2985f7b",
+    "2008q4_form345.zip": "d988870133297857",
+    "2009q1_form345.zip": "a81a4741c49b79c6",
+    "2009q2_form345.zip": "51e552335e82acec",
+    "2009q3_form345.zip": "a0302d87c82e1ced",
+    "2009q4_form345.zip": "4ff26071432bb997",
+    "2010q1_form345.zip": "bd7c7eaf3603bcee",
+    "2010q2_form345.zip": "1bafd756d517546c",
+    "2010q3_form345.zip": "8ba031550e019f62",
+    "2010q4_form345.zip": "1dba15dcac7b22a5",
+    "2011q1_form345.zip": "9cb7a76afdadd070",
+    "2011q2_form345.zip": "4c61838de792994f",
+    "2011q3_form345.zip": "a173d41967a2c859",
+    "2011q4_form345.zip": "47f35cc68de7c43c",
+    "2012q1_form345.zip": "0cac6f943813dae9",
+    "2012q2_form345.zip": "0ac1582986fd5a74",
+    "2012q3_form345.zip": "a4f3223313657293",
+    "2012q4_form345.zip": "aa328a6dd671ca9a"
+  },
+  "stats": {
+    "submissions": 1661989,
+    "p_rows": 402009,
+    "p_stale_or_future_trade": 23744,
+    "p_not_officer_director": 102671,
+    "p_bad_values": 6161,
+    "p_excluded_title": 12501,
+    "p_not_acquired": 2746,
+    "purchase_filings": 130001,
+    "venue_unstated": 117723,
+    "joint_filings": 3608,
+    "venue_placement": 10867,
+    "venue_open_market_stated": 1411
+  },
+  "purchase_filings": 130001,
+  "eligible_purchase_filings": 115748,
+  "events_by_year": {
+    "2006": {
+      "cross1": 3493,
+      "single_large": 1082,
+      "cross2": 1388,
+      "cross3": 664
+    },
+    "2007": {
+      "cross1": 5353,
+      "single_large": 1754,
+      "cross2": 2414,
+      "cross3": 1299
+    },
+    "2008": {
+      "cross1": 5872,
+      "cross2": 2946,
+      "single_large": 1847,
+      "cross3": 1622
+    },
+    "2009": {
+      "cross1": 4274,
+      "cross2": 1814,
+      "cross3": 1004,
+      "single_large": 1004
+    },
+    "2010": {
+      "cross2": 1444,
+      "cross1": 3820,
+      "single_large": 1028,
+      "cross3": 748
+    },
+    "2011": {
+      "cross3": 957,
+      "cross1": 4181,
+      "cross2": 1797,
+      "single_large": 1333
+    },
+    "2012": {
+      "single_large": 1098,
+      "cross1": 3572,
+      "cross3": 734,
+      "cross2": 1485
+    }
+  },
+  "cross3_flags": {
+    "uniform_price": 1226,
+    "ticker_conflict": 113,
+    "venue_stated_open_market": 50
+  },
+  "blank_ticker_events": 1337
+}
